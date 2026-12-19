@@ -98,8 +98,8 @@ const TR = {
     spaBookTitle: "Prenota trattamenti & SPA", spaBookSubtext: "Contattaci per prenotare un trattamento o accedere alla SPA. Gli orari indicati si riferiscono alla disponibilità di accesso alla SPA (sessione da 1 ora):",
     spaEmailBook: "Prenota via email",
     massaggi: [
-      { emoji: "🌿", name: "Relax", price: "€ 60,00", duration: "50 min", desc: "Un trattamento per ritrovare il rilassamento mentale, grazie alle essenze pregiate di bergamotto, limone, gelsomino, gardenia, menta e cedro." },
-      { emoji: "💪", name: "Decontratturante", price: "€ 60,00", duration: "50 min", desc: null },
+      { emoji: "🌿", name: "Relax", price: "€ 65,00", duration: "50 min", desc: "Un trattamento per ritrovare il rilassamento mentale, grazie alle essenze pregiate di bergamotto, limone, gelsomino, gardenia, menta e cedro." },
+      { emoji: "💪", name: "Decontratturante", price: "€ 65,00", duration: "50 min", desc: null },
       { emoji: "💧", name: "Linfodrenante", price: "€ 65,00", duration: "60 min", desc: null },
       { emoji: "✨", name: "Modellante", price: "€ 65,00", duration: "50 min", desc: null },
     ],
@@ -259,8 +259,8 @@ const TR = {
     spaBookTitle: "Book treatments & SPA", spaBookSubtext: "Contact us to book a treatment or access the SPA. The times shown refer to SPA access availability (1 hour session):",
     spaEmailBook: "Book via email",
     massaggi: [
-      { emoji: "🌿", name: "Relaxing", price: "€ 60.00", duration: "50 min", desc: "A treatment to restore mental relaxation, with precious bergamot, lemon, jasmine, gardenia, mint and cedar essences." },
-      { emoji: "💪", name: "Deep tissue", price: "€ 60.00", duration: "50 min", desc: null },
+      { emoji: "🌿", name: "Relaxing", price: "€ 65.00", duration: "50 min", desc: "A treatment to restore mental relaxation, with precious bergamot, lemon, jasmine, gardenia, mint and cedar essences." },
+      { emoji: "💪", name: "Deep tissue", price: "€ 65.00", duration: "50 min", desc: null },
       { emoji: "💧", name: "Lymphatic drainage", price: "€ 65.00", duration: "60 min", desc: null },
       { emoji: "✨", name: "Sculpting", price: "€ 65.00", duration: "50 min", desc: null },
     ],
